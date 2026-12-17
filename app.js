@@ -52,6 +52,3 @@ render(result);
 searchInput.addEventListener("input", applyFilters);
 // เริ่มทำงาน
 applyFilters();
-
-// ---------- เริ่มทํา งาน (ส่วนนี้อยู่ท้ายไฟล์เสมอ) ----------
-render(equipments);
